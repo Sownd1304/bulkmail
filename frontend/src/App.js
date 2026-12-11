@@ -6,7 +6,7 @@ function App() {
   const[Send,setSend]=useState("Send")
   const[emailList,setEmailList]=useState([])
   function send(){
-    const API_URL = "https://vercel.app";
+    const API_URL = "https://bulkmailapp-khaki.vercel.app";
     axios.post(`${API_URL}/sendemail`, { msg: msg, emailList: emailList })
   
    .then(function(data){
